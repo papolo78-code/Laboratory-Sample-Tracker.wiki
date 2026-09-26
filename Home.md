@@ -15,3 +15,27 @@ From the original concept through design, development, testing, and evaluation, 
 5.	Cloud and Data Considerations
 6.	Final Evaluation
 
+## Project Progress by Version 
+
+The Laboratory Sample Tracker is being developed incrementally throughout the
+course. Each version represents progress from initial planning through design,
+development, testing, and final implementation.
+
+### v0.1 - Initial Planning
+
+The initial version established the business problem, project objectives,
+application requirements, GitHub repository, and project documentation.
+
+### v0.2 - Current Design Update
+
+The current version expands the project through wireframing, user-interface
+design, application navigation planning, and consideration of cloud and data
+requirements. The GitHub Wiki has also been expanded to document the design
+process.
+
+### v0.3 - Future Development
+
+The next version will focus on implementing application functionality,
+validating user input, testing the application, debugging identified problems,
+and preparing the application code for final submission.
+
