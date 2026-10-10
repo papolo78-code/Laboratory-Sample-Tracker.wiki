@@ -39,3 +39,45 @@ The next version will focus on implementing application functionality,
 validating user input, testing the application, debugging identified problems,
 and preparing the application code for final submission.
 
+### Module 7 - Version Changelog
+
+Project: Laboratory Sample Tracker
+Development Platform: Android Studio, Kotlin, and Jetpack Compose
+
+### Previous Updates - Module 1-6
+
+•	Established the project objectives and laboratory sample tracking requirements.
+•	Developed the application outline and planned features.
+•	Created the Android Studio project and initial application structure.
+•	Uploaded available Kotlin source code and project configuration files to GitHub.
+•	Successfully built the original Android project using Gradle.
+•	Documented technical difficulties encountered with the Android emulator.
+
+### Current Updates - Module 7
+
+•	Added department selection for Controlled Substance, Trade, and Other Forensics.
+•	Developed the laboratory sample entry interface.
+•	Added fields for Sample ID, Date Received, Test Type, Priority, and Sample Status.
+•	Implemented basic validation for required fields.
+•	Added temporary in-memory sample storage.
+•	Added sample record cards and a total sample counter.
+•	Updated the GitHub README and committed development changes.
+
+### Future Updates - Module 8
+
+•	Review and verify the updated Kotlin source code.
+•	Attempt to resolve remaining build and emulator issues.
+•	Implement permanent sample storage if time permits.
+•	Improve the application interface and sample management features.
+•	Prepare the final application submission and supporting documentation.
+
+### Known Technical Limitations
+
+Repeated connectivity and launch issues with the Android simulator have made it impossible to run and test applications. The most recent application changes have not been confirmed by a successful build, even though a previous project version compiled successfully. 
+
+Furthermore, sample recordings are only kept in memory at this time and will disappear when the program ends.
+
+Following the professor's instructions, development has proceeded on GitHub to complete as much of the project as possible while documenting technical difficulties.
+
+
+
