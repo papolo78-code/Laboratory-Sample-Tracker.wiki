@@ -79,5 +79,47 @@ Furthermore, sample recordings are only kept in memory at this time and will dis
 
 Following the professor's instructions, development has proceeded on GitHub to complete as much of the project as possible while documenting technical difficulties.
 
+## Module 8 – Final Project Update
 
+## Project Summary
+
+The Laboratory Sample Tracker is an Android application prototype designed to help chemical and forensic laboratory personnel organize and monitor samples throughout the testing process.
+
+The application supports three laboratory departments: Controlled Substance, Trade, and Other Forensics.
+
+## Final Development Progress
+
+The Kotlin source code includes a sample entry interface with fields for Department, Sample ID, Date Received, Test Type, Priority, and Sample Status.
+
+Additional features implemented in the source code include required-field validation, a Save Sample button, temporary in-memory sample storage, individual sample record cards, and a total sample counter.
+
+The application was developed using Kotlin and Jetpack Compose, with GitHub used for source control and project documentation.
+
+## Version 0.5 – Final Documentation
+
+Prepared the Module 8 final project outline.
+
+Prepared a PowerPoint presentation describing the application and its potential value.
+
+Updated the README with final development progress.
+
+Documented technical challenges and application limitations.
+
+Identified future improvements for the application.
+
+## Technical Challenges
+
+The Android emulator experienced repeated startup and connectivity failures. Although an earlier version of the project compiled successfully using Gradle, the updated application has not been verified through a successful build or emulator run.
+
+The current sample storage implementation uses temporary memory. Permanent database storage and sample search remain planned enhancements.
+
+## Future Development
+
+Future improvements may include resolving emulator issues, testing the application, implementing permanent sample storage, adding search and filtering capabilities, and improving sample management functionality.
+
+## Final Project Status
+
+The project has progressed from initial planning and interface design to an Android application prototype with sample entry and temporary record management implemented in source code.
+
+The project demonstrates mobile application design, Kotlin programming, Jetpack Compose interface development, version control, and technical documentation. The updated application remains untested due to the documented development environment limitations.
 
